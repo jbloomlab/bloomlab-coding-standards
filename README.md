@@ -15,7 +15,7 @@ Shared coding standards for the lab; includes documents for both humans and AI c
 
 **Choose the model to fit the task.** Claude Code offers several models that differ in capability and usage cost; switch between them with `/model`. Design or debugging problems are worth the most capable models; routine edits may not be. If you are not sure how the models differ or which to pick, ask Jesse or someone who does.
 
-**Pay attention to the effort as well.** You can run models with different effort levels; switch between them with `/cost`. Higher effort costs more; nonetheless for complex thinking or planning tasks it is often worth using `high` or `xhigh`.
+**Pay attention to the effort as well.** You can run models with different effort levels; switch between them with `/effort`. Higher effort costs more; nonetheless for complex thinking or planning tasks it is often worth using `high` or `xhigh`.
 
 **For anything complex, ask for a plan.** Claude Code has different modes that you can switch between, including a plan mode. For anything complex, first explain to Claude Code the goal and your ideas for how it might be accomplished, then ask it to make a plan that you review together. Only then should you ask it to implement the plan. Except for routine edits, this approach is better than just having it make changes without first discussing the plan. The reason is that while Claude Code is extremely unlikely to make technical errors in writing code (much less likely than you!), it can often make conceptual or structural errors if it does not understand the task. _It is your job to clearly plan and define the task._
 
